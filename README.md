@@ -1,0 +1,27 @@
+# Olá, eu sou a Agne 👋
+
+Estudante de **Ciência da Computação na UFG** (6º semestre, conclusão prevista para dezembro de 2028).
+Quero usar dados e inteligência artificial para resolver problemas reais de negócio, entendendo a dor antes de propor a solução.
+
+## 🛠️ Ferramentas
+
+- **Linguagens:** Python, SQL e C
+- **IA:** ChatGPT, Claude, Copilot e Gemini
+- **Negócios:** CRM
+
+## 🌱 Desenvolvendo agora
+
+Git e GitHub, APIs REST, automação e IA aplicada a negócios.
+
+## ⭐ Destaques
+
+- Iniciação científica (PIBIC/CNPq) em Equações Diferenciais Ordinárias aplicadas à dinâmica populacional, apresentada no X CONEPE
+- Média global 9,0 e 2º lugar no processo seletivo de ingresso (UFJ)
+
+## 💻 Projetos
+
+- [Mini jogo 2D em Java](https://github.com/Agnekarilayne/TRABALHO-DE-POO): trabalho em grupo de Programação Orientada a Objetos
+
+## 📫 Contato
+
+[LinkedIn](https://www.linkedin.com/in/agne-karilayne/)
