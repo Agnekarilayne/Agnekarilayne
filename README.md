@@ -20,6 +20,7 @@ Git e GitHub, APIs REST, automação e IA aplicada a negócios.
 
 ## 💻 Projetos
 
+- [Classificação de cardiopatias em crianças](https://github.com/Agnekarilayne/cardiopatias-infantis-ml): trabalho em grupo de Aprendizagem de Máquina e Mineração de Dados na UFG; fui responsável pela transformação dos dados com PPA
 - [Mini jogo 2D em Java](https://github.com/Agnekarilayne/TRABALHO-DE-POO): trabalho em grupo de Programação Orientada a Objetos
 - [Batalha Naval](https://github.com/RayssaIssa/Batalha_Naval): jogo web em grupo da disciplina de Paradigmas de Programação na UFJ ([jogar](https://batalha-naval-beta.vercel.app/))
 
