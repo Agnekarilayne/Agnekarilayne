@@ -11,7 +11,7 @@ Quero usar dados e inteligência artificial para resolver problemas reais de neg
 
 ## 🌱 Desenvolvendo agora
 
-Git e GitHub, APIs REST, automação e IA aplicada a negócios.
+Automação e IA aplicada a negócios.
 
 ## ⭐ Destaques
 
